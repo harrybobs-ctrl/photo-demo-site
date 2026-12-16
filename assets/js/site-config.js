@@ -5,9 +5,9 @@
    `tenants` below. The key is the customer's demo ID.
 
    Their unique demo link is:
-     https://USERNAME.github.io/REPOSITORY-NAME/?c=<demo-id>
+     https://harrybobs-ctrl.github.io/photographydemo2/?c=<demo-id>
    e.g.
-     https://USERNAME.github.io/REPOSITORY-NAME/?c=little-lotus-chennai
+     https://harrybobs-ctrl.github.io/photographydemo2/?c=little-lotus-chennai
 
    The ID is remembered while the visitor browses, and every internal
    link keeps it, so all pages show that customer's details.
@@ -18,7 +18,7 @@
 window.SITE_CONFIG = {
   /* Public base URL of the site, used for canonical/OG tags and sitemap.
      Replace with your GitHub Pages URL (keep the trailing slash). */
-  siteUrl: "https://USERNAME.github.io/REPOSITORY-NAME/",
+  siteUrl: "https://harrybobs-ctrl.github.io/photographydemo2/",
 
   /* Tenant shown when no ?c= is given or the ID is unknown. */
   defaultTenant: "little-lotus-chennai",

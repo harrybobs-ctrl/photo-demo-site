@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content import IMAGES, SERVICES, CORPORATE, GALLERY_TABS, HOME_FAQS, PACKAGES, FORM_SERVICES, by_cat, U
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-SITE_URL = "https://USERNAME.github.io/REPOSITORY-NAME/"
+SITE_URL = "https://harrybobs-ctrl.github.io/photographydemo2/"
 
 # No-JS fallback values (the default tenant). JS replaces them per customer.
 DEFAULTS = {

@@ -8,15 +8,10 @@ Each of your customers gets their own demo link. The page reads their business d
 
 ## 1. Publish on GitHub Pages
 
-1. Create a repository, for example `photo-demo`, and upload **everything in this folder**, including the hidden `.nojekyll` file.
+1. The repository is `photographydemo2`. It must contain **everything in this folder**, including the hidden `.nojekyll` file.
 2. On GitHub, open **Settings → Pages**. Set the source to **Deploy from a branch**, then pick `main` and `/ (root)`.
-3. After a minute the site is live at `https://USERNAME.github.io/photo-demo/`.
-4. Replace `https://USERNAME.github.io/REPOSITORY-NAME/` with your real URL in these three places:
-   - `assets/js/site-config.js` (`siteUrl`)
-   - `sitemap.xml`
-   - `robots.txt`
-
-   Search and replace across the HTML files too, so the static canonical tags match. `tools/build.py` has a `SITE_URL` constant if you regenerate the pages.
+3. After a minute the site is live at `https://harrybobs-ctrl.github.io/photographydemo2/`.
+4. This URL is already set in `assets/js/site-config.js` (`siteUrl`), `sitemap.xml`, `robots.txt` and the canonical tags. If you move the site, change `siteUrl` and `SITE_URL` in `tools/build.py`, then run `python3 tools/build.py`.
 
 ## 2. Give each customer a unique demo link
 
@@ -40,7 +35,7 @@ All customer data lives in **`assets/js/site-config.js`**. To add a customer, co
 The customer's demo link is:
 
 ```
-https://USERNAME.github.io/photo-demo/?c=CUSTOMER-ID
+https://harrybobs-ctrl.github.io/photographydemo2/?c=CUSTOMER-ID
 ```
 
 Examples using the three sample customers:

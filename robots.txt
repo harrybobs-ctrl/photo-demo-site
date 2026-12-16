@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://USERNAME.github.io/REPOSITORY-NAME/sitemap.xml
+Sitemap: https://harrybobs-ctrl.github.io/photographydemo2/sitemap.xml

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/newborn-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/pre-birthday-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/baby-kids-themed-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/baby-kids-model-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/cake-smash-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/pre-wedding-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/maternity-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/couple-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/services/fashion-model-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/gallery/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://USERNAME.github.io/REPOSITORY-NAME/contact/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/about/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/newborn-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/pre-birthday-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/baby-kids-themed-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/baby-kids-model-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/cake-smash-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/pre-wedding-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/maternity-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/couple-photoshoot/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/services/fashion-model-photoshoots/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/gallery/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://harrybobs-ctrl.github.io/photographydemo2/contact/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
