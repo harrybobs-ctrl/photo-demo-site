@@ -1,0 +1,125 @@
+/* =========================================================
+   responsive.css: breakpoints (mobile-first, min-width).
+   Tested widths: 320 360 375 390 393 414 430 768 820 1024
+   1280 1366 1440 1920.
+   ========================================================= */
+
+/* Very small phones (iPhone SE 1st gen, 320px) */
+@media (max-width: 359px) {
+  :root { --gutter: 14px; }
+  .brand-mark { width: 38px; height: 38px; font-size: .9rem; }
+  .brand-name { font-size: 1.05rem; max-width: 48vw; }
+  .brand-sub { letter-spacing: .16em; font-size: .56rem; }
+  .btn-lg { padding: 13px 20px; }
+  .hero-rating { font-size: .88rem; }
+  .stat-label { letter-spacing: .08em; font-size: .7rem; }
+  .timeline li { grid-template-columns: 62px 1fr; gap: 12px; }
+  .option-meta { grid-template-columns: 1fr; }
+}
+
+/* Phones: full-width buttons in heroes for big tap targets */
+@media (max-width: 599px) {
+  .hero .btn-row .btn, .page-hero .btn-row .btn, .cta-band .btn-row .btn { flex: 1 1 100%; }
+  .hero { padding-top: 48px; }
+}
+
+/* Large phones / small tablets */
+@media (min-width: 600px) {
+  :root { --gutter: 28px; }
+  .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .booking-form { padding: 32px 28px; }
+  .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .related-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-col-wide { grid-column: span 2; }
+  .footer-col-wide .cols-2 { grid-template-columns: 1fr 1fr; column-gap: 24px; }
+  .footer-bottom-inner { flex-direction: row; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .wa-label { display: inline; padding-right: 6px; }
+  .wa-float { padding: 12px 18px 12px 14px; }
+}
+
+/* Tablets: iPad Mini 768, iPad Air 820 */
+@media (min-width: 768px) {
+  :root { --header-h: 76px; }
+  .section, .booking, .stats-section { padding: 96px 0; }
+  .page-hero { min-height: 460px; padding: 80px 0 84px; }
+  .stats-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  .pkg-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+  .pkg-card { padding: 34px 22px 24px; }
+  .option-grid { grid-template-columns: 1fr 1fr; }
+  .tabs { justify-content: center; flex-wrap: wrap; overflow: visible; }
+  .header-cta { display: inline-flex; }
+  .brand-name { max-width: none; font-size: 1.35rem; }
+  .brand-mark { width: 46px; height: 46px; }
+  .map-wrap iframe { height: 440px; }
+  .timeline li { grid-template-columns: 110px 1fr; gap: 24px; padding: 22px 0; }
+  .t-time { font-size: 1.5rem; }
+  .feature-cards { grid-template-columns: 1fr; }
+}
+
+/* Small laptops & iPad landscape / iPad Pro (1024) */
+@media (min-width: 1024px) {
+  :root { --gutter: 32px; }
+  .nav-toggle, .nav-mobile-extra { display: none; }
+  .main-nav { position: static; transform: none; visibility: visible; background: none; padding: 0; overflow: visible; }
+  .nav-list { display: flex; align-items: center; gap: 4px; }
+  .nav-list > li { border: 0; }
+  .nav-list > li > a { min-height: 44px; padding: 0 12px; font-size: .97rem; position: relative; }
+  .nav-list > li > a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 6px; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+  .nav-list > li > a:hover::after, .nav-list > li > a[aria-current="page"]::after { transform: scaleX(1); }
+  .has-dropdown { display: flex; align-items: center; }
+  .has-dropdown > a { padding-right: 2px !important; }
+  .dd-toggle { position: static; width: 34px; height: 44px; }
+  .dd-toggle svg { width: 20px; height: 20px; }
+  .dropdown {
+    display: block; position: absolute; top: 100%; left: 0; min-width: 290px; padding: 10px;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-lg);
+    opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .25s, transform .25s, visibility .25s;
+  }
+  .dropdown::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+  .has-dropdown.is-open .dropdown { opacity: 1; visibility: visible; transform: none; }
+  .dropdown a { border: 0; min-height: 42px; padding: 0 12px; border-radius: 8px; font-size: .95rem; }
+  .dropdown a:hover, .dropdown a[aria-current="page"] { background: var(--tint); }
+  .header-inner { gap: 20px; }
+  .site-header { background: rgba(255, 250, 245, .94); backdrop-filter: saturate(160%) blur(10px); -webkit-backdrop-filter: saturate(160%) blur(10px); }
+
+  .svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+  .svc-grid > .svc-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; flex-direction: row; }
+  .svc-grid > .svc-card:last-child:nth-child(3n+1) .svc-media { flex: 0 0 calc((100% - 52px) / 3 * 2 + 26px); aspect-ratio: 21 / 9; }
+  .svc-grid > .svc-card:last-child:nth-child(3n+1) .svc-body { justify-content: center; padding: 32px; }
+  .split { grid-template-columns: 1fr 1fr; gap: 64px; }
+  .why-layout { grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: start; }
+  .gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .booking-grid { grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: start; }
+  .footer-grid { grid-template-columns: 1.2fr .7fr 2fr 1.3fr; gap: 40px; }
+  .footer-col-wide { grid-column: auto; }
+  .hero h1 { max-width: 19ch; }
+}
+
+/* Laptops 1280 / 1366 */
+@media (min-width: 1280px) {
+  .header-actions .header-social { display: flex; }
+  .header-social a { width: 36px; height: 36px; }
+  .nav-list > li > a { padding: 0 14px; }
+}
+
+/* 1440 */
+@media (min-width: 1440px) {
+  :root { --container: 1320px; }
+  .section, .booking, .stats-section { padding: 112px 0; }
+}
+
+/* Large desktop 1920 */
+@media (min-width: 1800px) {
+  :root { --container: 1480px; }
+  body { font-size: 17px; }
+  .page-hero { min-height: 540px; }
+}
+
+/* Short landscape phones: keep hero usable */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { min-height: auto; padding: 40px 0 70px; }
+  .scroll-cue { display: none; }
+}

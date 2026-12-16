@@ -1,0 +1,679 @@
+{
+  "source": "Unsplash (https://unsplash.com) under the Unsplash License: free for commercial use, no attribution required.",
+  "delivery": "Hot-linked from images.unsplash.com with responsive srcset (480-2000px wide) for HD clarity.",
+  "note": "The reference site's own photos were not copied. Replace any entry with the customer's own photos for a real launch.",
+  "categories": {
+    "newborn": {
+      "usedOn": [
+        "newborn-photoshoot"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1791013908525-774ca6447202",
+          "alt": "Newborn baby wrapped in pink cloth on red fabric surrounded by flowers",
+          "url": "https://images.unsplash.com/photo-1791013908525-774ca6447202?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1791013908525-774ca6447202"
+        },
+        {
+          "id": "1773243086679-20c427d28092",
+          "alt": "Newborn baby sleeping peacefully on a soft blanket",
+          "url": "https://images.unsplash.com/photo-1773243086679-20c427d28092?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1773243086679-20c427d28092"
+        },
+        {
+          "id": "1770059706518-ece8f7264055",
+          "alt": "Newborn sleeping in a crib during a home session",
+          "url": "https://images.unsplash.com/photo-1770059706518-ece8f7264055?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1770059706518-ece8f7264055"
+        },
+        {
+          "id": "1470116945706-e6bf5d5a53ca",
+          "alt": "Newborn baby holding a parent's index finger",
+          "url": "https://images.unsplash.com/photo-1470116945706-e6bf5d5a53ca?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1470116945706-e6bf5d5a53ca"
+        },
+        {
+          "id": "1510154221590-ff63e90a136f",
+          "alt": "Parent holding tiny newborn feet",
+          "url": "https://images.unsplash.com/photo-1510154221590-ff63e90a136f?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1510154221590-ff63e90a136f"
+        },
+        {
+          "id": "1773243086577-5a98bc868a2f",
+          "alt": "Mother holding her newborn baby by a window",
+          "url": "https://images.unsplash.com/photo-1773243086577-5a98bc868a2f?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1773243086577-5a98bc868a2f"
+        },
+        {
+          "id": "1533483595632-c5f0e57a1936",
+          "alt": "Newborn lying on a wrapped fabric posing bed",
+          "url": "https://images.unsplash.com/photo-1533483595632-c5f0e57a1936?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1533483595632-c5f0e57a1936"
+        },
+        {
+          "id": "1773243086564-a444f7d8a61b",
+          "alt": "Parent cradling a sleeping newborn in window light",
+          "url": "https://images.unsplash.com/photo-1773243086564-a444f7d8a61b?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1773243086564-a444f7d8a61b"
+        },
+        {
+          "id": "1580301762395-21ce84d00bc6",
+          "alt": "Newborn tucked under a white blanket",
+          "url": "https://images.unsplash.com/photo-1580301762395-21ce84d00bc6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1580301762395-21ce84d00bc6"
+        },
+        {
+          "id": "1773243086631-962baefccd8a",
+          "alt": "Newborn asleep on a cream blanket, close-up",
+          "url": "https://images.unsplash.com/photo-1773243086631-962baefccd8a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1773243086631-962baefccd8a"
+        },
+        {
+          "id": "1552819289-824d37ca69d2",
+          "alt": "Close-up of a parent holding a newborn's hand",
+          "url": "https://images.unsplash.com/photo-1552819289-824d37ca69d2?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1552819289-824d37ca69d2"
+        },
+        {
+          "id": "1582486225644-aeacf6aa0b1b",
+          "alt": "Adult hand holding a tiny baby hand",
+          "url": "https://images.unsplash.com/photo-1582486225644-aeacf6aa0b1b?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1582486225644-aeacf6aa0b1b"
+        },
+        {
+          "id": "1604917621956-10dfa7cce2e7",
+          "alt": "Newborn in a white knit cap on white textile",
+          "url": "https://images.unsplash.com/photo-1604917621956-10dfa7cce2e7?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1604917621956-10dfa7cce2e7"
+        },
+        {
+          "id": "1778276273944-40a8fdefbc5f",
+          "alt": "Mother and newborn lying together on white bedding",
+          "url": "https://images.unsplash.com/photo-1778276273944-40a8fdefbc5f?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1778276273944-40a8fdefbc5f"
+        }
+      ]
+    },
+    "baby-themed": {
+      "usedOn": [
+        "baby-kids-themed-photoshoots"
+      ],
+      "note": "Indian babies in traditional/festival styling; used for Baby & Kids Themed.",
+      "images": [
+        {
+          "id": "1780329935489-b7b4d5d834e4",
+          "alt": "Smiling Indian baby with a bindi in a yellow outfit",
+          "url": "https://images.unsplash.com/photo-1780329935489-b7b4d5d834e4?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329935489-b7b4d5d834e4"
+        },
+        {
+          "id": "1768657892229-99b3be035614",
+          "alt": "Baby in a traditional Bengali topor hat and outfit",
+          "url": "https://images.unsplash.com/photo-1768657892229-99b3be035614?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1768657892229-99b3be035614"
+        },
+        {
+          "id": "1780329941302-70653366202e",
+          "alt": "Baby sitting on a red chair looking at the camera",
+          "url": "https://images.unsplash.com/photo-1780329941302-70653366202e?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329941302-70653366202e"
+        },
+        {
+          "id": "1784815054315-1aaf200e6b0c",
+          "alt": "Baby with a traditional forehead mark held by a parent",
+          "url": "https://images.unsplash.com/photo-1784815054315-1aaf200e6b0c?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1784815054315-1aaf200e6b0c"
+        },
+        {
+          "id": "1780329944475-96788c826752",
+          "alt": "Baby in a black headscarf with a bindi looking up",
+          "url": "https://images.unsplash.com/photo-1780329944475-96788c826752?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329944475-96788c826752"
+        },
+        {
+          "id": "1780329925494-8500b1501d74",
+          "alt": "Baby wearing a silver bracelet looking down",
+          "url": "https://images.unsplash.com/photo-1780329925494-8500b1501d74?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329925494-8500b1501d74"
+        },
+        {
+          "id": "1780329935227-5f9fff86e706",
+          "alt": "Baby with a bindi drinking from a bottle",
+          "url": "https://images.unsplash.com/photo-1780329935227-5f9fff86e706?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329935227-5f9fff86e706"
+        },
+        {
+          "id": "1780329941563-866557aca9f7",
+          "alt": "Mother smiling while holding her baby over her shoulder",
+          "url": "https://images.unsplash.com/photo-1780329941563-866557aca9f7?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329941563-866557aca9f7"
+        },
+        {
+          "id": "1780329941775-3303f3122ce6",
+          "alt": "Mother holding her baby beside a window",
+          "url": "https://images.unsplash.com/photo-1780329941775-3303f3122ce6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1780329941775-3303f3122ce6"
+        },
+        {
+          "id": "1630305131239-c8df91783f10",
+          "alt": "Baby with dark hair and wide eyes looking upward",
+          "url": "https://images.unsplash.com/photo-1630305131239-c8df91783f10?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1630305131239-c8df91783f10"
+        },
+        {
+          "id": "1582688638604-5f3e9b626fb5",
+          "alt": "Baby lying in a red hammock prop",
+          "url": "https://images.unsplash.com/photo-1582688638604-5f3e9b626fb5?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1582688638604-5f3e9b626fb5"
+        },
+        {
+          "id": "1594135356513-14291e55162a",
+          "alt": "Little girl in a red dress sitting on a wooden floor",
+          "url": "https://images.unsplash.com/photo-1594135356513-14291e55162a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1594135356513-14291e55162a"
+        },
+        {
+          "id": "1617331140180-e8262094733a",
+          "alt": "Smiling baby in a grey romper on a faux-fur rug",
+          "url": "https://images.unsplash.com/photo-1617331140180-e8262094733a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1617331140180-e8262094733a"
+        }
+      ]
+    },
+    "kids-model": {
+      "usedOn": [
+        "baby-kids-model-photoshoots"
+      ],
+      "note": "No dedicated kids-model library existed; used studio-style child portraits from Unsplash as the closest match.",
+      "images": [
+        {
+          "id": "1566513857792-9a52cd97e06d",
+          "alt": "Toddler in a yellow shirt, studio portrait",
+          "url": "https://images.unsplash.com/photo-1566513857792-9a52cd97e06d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1566513857792-9a52cd97e06d"
+        },
+        {
+          "id": "1706307121034-81829ec35a0d",
+          "alt": "Little boy smiling for a portfolio portrait",
+          "url": "https://images.unsplash.com/photo-1706307121034-81829ec35a0d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1706307121034-81829ec35a0d"
+        },
+        {
+          "id": "1662122071926-9dfd4e518dec",
+          "alt": "Child with curly hair, close-up portrait",
+          "url": "https://images.unsplash.com/photo-1662122071926-9dfd4e518dec?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1662122071926-9dfd4e518dec"
+        },
+        {
+          "id": "1726303827945-9c6e9c3a1a63",
+          "alt": "Little girl posing on a chair with her hand on her chin",
+          "url": "https://images.unsplash.com/photo-1726303827945-9c6e9c3a1a63?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1726303827945-9c6e9c3a1a63"
+        },
+        {
+          "id": "1726303828014-e515d5a737fb",
+          "alt": "Little girl in a blue dress seated for a portrait",
+          "url": "https://images.unsplash.com/photo-1726303828014-e515d5a737fb?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1726303828014-e515d5a737fb"
+        },
+        {
+          "id": "1726303828083-d1cf58d732cb",
+          "alt": "Little boy with a mohawk, editorial kids portrait",
+          "url": "https://images.unsplash.com/photo-1726303828083-d1cf58d732cb?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1726303828083-d1cf58d732cb"
+        },
+        {
+          "id": "1472490059022-d5d084f09e5e",
+          "alt": "Girl holding her hair, soft-focus kids portrait",
+          "url": "https://images.unsplash.com/photo-1472490059022-d5d084f09e5e?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1472490059022-d5d084f09e5e"
+        },
+        {
+          "id": "1506804880640-f3205deb1b8b",
+          "alt": "Shallow-focus portrait of a young girl",
+          "url": "https://images.unsplash.com/photo-1506804880640-f3205deb1b8b?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1506804880640-f3205deb1b8b"
+        },
+        {
+          "id": "1613248948503-74857459cd73",
+          "alt": "Girl in a red long-sleeve top, kids model shoot",
+          "url": "https://images.unsplash.com/photo-1613248948503-74857459cd73?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1613248948503-74857459cd73"
+        },
+        {
+          "id": "1700549038858-644755dd80c4",
+          "alt": "Little girl with a flower in her hair",
+          "url": "https://images.unsplash.com/photo-1700549038858-644755dd80c4?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1700549038858-644755dd80c4"
+        }
+      ]
+    },
+    "cakesmash": {
+      "usedOn": [
+        "cake-smash-photoshoot"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1564228511783-821f2f547f44",
+          "alt": "Baby sitting beside a round first-birthday cake",
+          "url": "https://images.unsplash.com/photo-1564228511783-821f2f547f44?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1564228511783-821f2f547f44"
+        },
+        {
+          "id": "1675130023188-bbed24881d23",
+          "alt": "Little girl sitting in front of a pink cake",
+          "url": "https://images.unsplash.com/photo-1675130023188-bbed24881d23?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1675130023188-bbed24881d23"
+        },
+        {
+          "id": "1675130155886-6fe33665bd65",
+          "alt": "Toddler reaching for a pink smash cake",
+          "url": "https://images.unsplash.com/photo-1675130155886-6fe33665bd65?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1675130155886-6fe33665bd65"
+        },
+        {
+          "id": "1691630346792-f0463efc0cc8",
+          "alt": "Toddler with cake all over his face",
+          "url": "https://images.unsplash.com/photo-1691630346792-f0463efc0cc8?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1691630346792-f0463efc0cc8"
+        },
+        {
+          "id": "1758312906927-8cfd0a298803",
+          "alt": "Baby in a party hat with doughnuts",
+          "url": "https://images.unsplash.com/photo-1758312906927-8cfd0a298803?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1758312906927-8cfd0a298803"
+        },
+        {
+          "id": "1758311848892-3a487d80cf30",
+          "alt": "Baby covered in chocolate during a smash session",
+          "url": "https://images.unsplash.com/photo-1758311848892-3a487d80cf30?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1758311848892-3a487d80cf30"
+        },
+        {
+          "id": "1758312906874-9bfd04023722",
+          "alt": "Baby celebrating a half-birthday with treats",
+          "url": "https://images.unsplash.com/photo-1758312906874-9bfd04023722?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1758312906874-9bfd04023722"
+        },
+        {
+          "id": "1758311848910-63c44adef272",
+          "alt": "Baby covered in frosting next to a milestone sign",
+          "url": "https://images.unsplash.com/photo-1758311848910-63c44adef272?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1758311848910-63c44adef272"
+        },
+        {
+          "id": "1604824621328-5c03580f92bc",
+          "alt": "Baby sitting on white backdrop for a cake smash",
+          "url": "https://images.unsplash.com/photo-1604824621328-5c03580f92bc?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1604824621328-5c03580f92bc"
+        }
+      ]
+    },
+    "pre-birthday": {
+      "usedOn": [
+        "pre-birthday-photoshoot"
+      ],
+      "note": "Pre-birthday uses kids birthday and party portraits; closest match to a pre-party themed shoot.",
+      "images": [
+        {
+          "id": "1516668557604-c8e814fdb184",
+          "alt": "Toddler blowing out birthday candles",
+          "url": "https://images.unsplash.com/photo-1516668557604-c8e814fdb184?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1516668557604-c8e814fdb184"
+        },
+        {
+          "id": "1530103862676-de8c9debad1d",
+          "alt": "Colourful birthday balloons, close-up",
+          "url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1530103862676-de8c9debad1d"
+        },
+        {
+          "id": "1531956531700-dc0ee0f1f9a5",
+          "alt": "Birthday party decor set-up",
+          "url": "https://images.unsplash.com/photo-1531956531700-dc0ee0f1f9a5?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1531956531700-dc0ee0f1f9a5"
+        },
+        {
+          "id": "1509666537727-9154b6962292",
+          "alt": "Girls in birthday hats blowing balloons",
+          "url": "https://images.unsplash.com/photo-1509666537727-9154b6962292?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1509666537727-9154b6962292"
+        },
+        {
+          "id": "1608790672275-309c02d888ff",
+          "alt": "Boy and girl blowing birthday candles together",
+          "url": "https://images.unsplash.com/photo-1608790672275-309c02d888ff?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1608790672275-309c02d888ff"
+        },
+        {
+          "id": "1765530950709-67e6af4ce3ad",
+          "alt": "Children celebrating with balloons and cake",
+          "url": "https://images.unsplash.com/photo-1765530950709-67e6af4ce3ad?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1765530950709-67e6af4ce3ad"
+        },
+        {
+          "id": "1660046791394-d9201f1148c2",
+          "alt": "Little girl in a white party dress",
+          "url": "https://images.unsplash.com/photo-1660046791394-d9201f1148c2?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1660046791394-d9201f1148c2"
+        },
+        {
+          "id": "1595678399575-3b3cfe7c8864",
+          "alt": "Girl in a white dress sitting on a bed, pre-birthday portrait",
+          "url": "https://images.unsplash.com/photo-1595678399575-3b3cfe7c8864?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1595678399575-3b3cfe7c8864"
+        },
+        {
+          "id": "1554727225-ee66ff0a1bc5",
+          "alt": "Dinosaur toys beside a birthday cake slice",
+          "url": "https://images.unsplash.com/photo-1554727225-ee66ff0a1bc5?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1554727225-ee66ff0a1bc5"
+        }
+      ]
+    },
+    "maternity": {
+      "usedOn": [
+        "maternity-photoshoot"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1538678867871-8a43e7487746",
+          "alt": "Expecting mother in a sunlit field",
+          "url": "https://images.unsplash.com/photo-1538678867871-8a43e7487746?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1538678867871-8a43e7487746"
+        },
+        {
+          "id": "1568043625493-2b0633c7c491",
+          "alt": "Expecting mother in a green dress holding her bump",
+          "url": "https://images.unsplash.com/photo-1568043625493-2b0633c7c491?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1568043625493-2b0633c7c491"
+        },
+        {
+          "id": "1493101670003-a9c7db5858b2",
+          "alt": "Mother-to-be cradling her baby bump",
+          "url": "https://images.unsplash.com/photo-1493101670003-a9c7db5858b2?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1493101670003-a9c7db5858b2"
+        },
+        {
+          "id": "1710897869625-feacd81ed629",
+          "alt": "Studio maternity portrait in neutral tones",
+          "url": "https://images.unsplash.com/photo-1710897869625-feacd81ed629?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1710897869625-feacd81ed629"
+        },
+        {
+          "id": "1710897868917-1b2ddbf697ee",
+          "alt": "Maternity portrait with a tan top in the studio",
+          "url": "https://images.unsplash.com/photo-1710897868917-1b2ddbf697ee?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1710897868917-1b2ddbf697ee"
+        },
+        {
+          "id": "1710897872898-3bc4353682ce",
+          "alt": "Black-and-white maternity portrait",
+          "url": "https://images.unsplash.com/photo-1710897872898-3bc4353682ce?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1710897872898-3bc4353682ce"
+        },
+        {
+          "id": "1710897778594-05f9af5d691a",
+          "alt": "Fine-art black-and-white maternity silhouette",
+          "url": "https://images.unsplash.com/photo-1710897778594-05f9af5d691a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1710897778594-05f9af5d691a"
+        },
+        {
+          "id": "1495345771350-5f3374c052f3",
+          "alt": "Expecting mother standing among green plants",
+          "url": "https://images.unsplash.com/photo-1495345771350-5f3374c052f3?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1495345771350-5f3374c052f3"
+        }
+      ]
+    },
+    "pre-wedding": {
+      "usedOn": [
+        "pre-wedding-photoshoot"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1630526720753-aa4e71acf67d",
+          "alt": "Couple in traditional Indian attire on a rock by a river",
+          "url": "https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1630526720753-aa4e71acf67d"
+        },
+        {
+          "id": "1665960213508-48f07086d49c",
+          "alt": "Indian couple in traditional attire, pre-wedding portrait",
+          "url": "https://images.unsplash.com/photo-1665960213508-48f07086d49c?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1665960213508-48f07086d49c"
+        },
+        {
+          "id": "1735052711950-c31c729c2a4e",
+          "alt": "Couple in Indian attire standing on a road",
+          "url": "https://images.unsplash.com/photo-1735052711950-c31c729c2a4e?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1735052711950-c31c729c2a4e"
+        },
+        {
+          "id": "1764286954620-28029fbae9b6",
+          "alt": "Bride and groom in traditional Indian wedding attire",
+          "url": "https://images.unsplash.com/photo-1764286954620-28029fbae9b6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1764286954620-28029fbae9b6"
+        },
+        {
+          "id": "1640953146604-2596432ee1eb",
+          "alt": "Couple dressed in traditional Indian garments",
+          "url": "https://images.unsplash.com/photo-1640953146604-2596432ee1eb?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1640953146604-2596432ee1eb"
+        },
+        {
+          "id": "1735052712464-9d24b69be5f5",
+          "alt": "Bride and groom on a forest path",
+          "url": "https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1735052712464-9d24b69be5f5"
+        },
+        {
+          "id": "1767790693955-bb886f16dce9",
+          "alt": "Smiling couple in Indian attire walking down steps",
+          "url": "https://images.unsplash.com/photo-1767790693955-bb886f16dce9?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1767790693955-bb886f16dce9"
+        },
+        {
+          "id": "1599462616558-2b75fd26a283",
+          "alt": "Groom in a white sherwani kissing his bride in a lehenga",
+          "url": "https://images.unsplash.com/photo-1599462616558-2b75fd26a283?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1599462616558-2b75fd26a283"
+        },
+        {
+          "id": "1621801306185-8c0ccf9c8eb8",
+          "alt": "Two hands with intricate mehendi holding each other",
+          "url": "https://images.unsplash.com/photo-1621801306185-8c0ccf9c8eb8?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1621801306185-8c0ccf9c8eb8"
+        },
+        {
+          "id": "1779475559689-a19f9c339352",
+          "alt": "Smiling couple in traditional Indian wedding attire",
+          "url": "https://images.unsplash.com/photo-1779475559689-a19f9c339352?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1779475559689-a19f9c339352"
+        }
+      ]
+    },
+    "couple": {
+      "usedOn": [
+        "couple-photoshoot"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1774814319627-6b105a4dbf03",
+          "alt": "Couple sitting on a boat at sunset",
+          "url": "https://images.unsplash.com/photo-1774814319627-6b105a4dbf03?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1774814319627-6b105a4dbf03"
+        },
+        {
+          "id": "1774814328175-86c1ed4949e6",
+          "alt": "Smiling couple outdoors in traditional attire",
+          "url": "https://images.unsplash.com/photo-1774814328175-86c1ed4949e6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1774814328175-86c1ed4949e6"
+        },
+        {
+          "id": "1774814318501-b978efc6fb98",
+          "alt": "Couple sitting together on a boat",
+          "url": "https://images.unsplash.com/photo-1774814318501-b978efc6fb98?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1774814318501-b978efc6fb98"
+        },
+        {
+          "id": "1591969851586-adbbd4accf81",
+          "alt": "Silhouette of a couple embracing in golden light",
+          "url": "https://images.unsplash.com/photo-1591969851586-adbbd4accf81?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1591969851586-adbbd4accf81"
+        },
+        {
+          "id": "1615966650071-855b15f29ad1",
+          "alt": "Couple dancing on a beach at golden hour",
+          "url": "https://images.unsplash.com/photo-1615966650071-855b15f29ad1?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1615966650071-855b15f29ad1"
+        },
+        {
+          "id": "1490723186985-6d7672633c86",
+          "alt": "Man kissing his partner's forehead",
+          "url": "https://images.unsplash.com/photo-1490723186985-6d7672633c86?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1490723186985-6d7672633c86"
+        },
+        {
+          "id": "1719857646787-38c9c5f79312",
+          "alt": "Couple leaning against a wall, candid portrait",
+          "url": "https://images.unsplash.com/photo-1719857646787-38c9c5f79312?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1719857646787-38c9c5f79312"
+        },
+        {
+          "id": "1686294590361-77d765d76aad",
+          "alt": "Couple standing side by side, outdoor portrait",
+          "url": "https://images.unsplash.com/photo-1686294590361-77d765d76aad?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1686294590361-77d765d76aad"
+        }
+      ]
+    },
+    "fashion": {
+      "usedOn": [
+        "fashion-model-photoshoots"
+      ],
+      "note": "",
+      "images": [
+        {
+          "id": "1631005436794-ccaa79de61ba",
+          "alt": "Model in a red and gold saree on stone steps",
+          "url": "https://images.unsplash.com/photo-1631005436794-ccaa79de61ba?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1631005436794-ccaa79de61ba"
+        },
+        {
+          "id": "1617633150878-7df1d12a9a57",
+          "alt": "Model in a red and gold saree, editorial portrait",
+          "url": "https://images.unsplash.com/photo-1617633150878-7df1d12a9a57?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1617633150878-7df1d12a9a57"
+        },
+        {
+          "id": "1716504628084-97224213ca6d",
+          "alt": "Model wearing a traditional head piece and bangles",
+          "url": "https://images.unsplash.com/photo-1716504628084-97224213ca6d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1716504628084-97224213ca6d"
+        },
+        {
+          "id": "1716504628204-47f2df8d2634",
+          "alt": "Model in a black and gold ethnic outfit",
+          "url": "https://images.unsplash.com/photo-1716504628204-47f2df8d2634?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1716504628204-47f2df8d2634"
+        },
+        {
+          "id": "1756483488645-5973a1a92e33",
+          "alt": "Model in an ornate maroon lehenga with bridal make-up",
+          "url": "https://images.unsplash.com/photo-1756483488645-5973a1a92e33?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1756483488645-5973a1a92e33"
+        },
+        {
+          "id": "1688828028702-55d50a360f6f",
+          "alt": "Model in a red outfit wearing a nose ring",
+          "url": "https://images.unsplash.com/photo-1688828028702-55d50a360f6f?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1688828028702-55d50a360f6f"
+        },
+        {
+          "id": "1689147782410-8630824fffa6",
+          "alt": "Model in a pink top posing for a portfolio",
+          "url": "https://images.unsplash.com/photo-1689147782410-8630824fffa6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1689147782410-8630824fffa6"
+        },
+        {
+          "id": "1589363348179-3cced6b7b6d3",
+          "alt": "Model in a crop top and printed skirt",
+          "url": "https://images.unsplash.com/photo-1589363348179-3cced6b7b6d3?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1589363348179-3cced6b7b6d3"
+        },
+        {
+          "id": "1612595391900-29390866733a",
+          "alt": "Model in a red and white dress holding wheat",
+          "url": "https://images.unsplash.com/photo-1612595391900-29390866733a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1612595391900-29390866733a"
+        }
+      ]
+    },
+    "corporate": {
+      "usedOn": [],
+      "note": "Used on the Home/Services 'Corporate Photography' card only (no dedicated page in the top menu).",
+      "images": [
+        {
+          "id": "1560250097-0b93528c311a",
+          "alt": "Corporate headshot of a man in a suit",
+          "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1560250097-0b93528c311a"
+        },
+        {
+          "id": "1771244702701-6c9edac63255",
+          "alt": "Smiling professional in a suit in an office",
+          "url": "https://images.unsplash.com/photo-1771244702701-6c9edac63255?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1771244702701-6c9edac63255"
+        },
+        {
+          "id": "1573497019940-1c28c88b4f3e",
+          "alt": "Professional woman, corporate portrait",
+          "url": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1573497019940-1c28c88b4f3e"
+        },
+        {
+          "id": "1760543998147-117ae5649c5c",
+          "alt": "Professional woman in a white suit, headshot",
+          "url": "https://images.unsplash.com/photo-1760543998147-117ae5649c5c?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1760543998147-117ae5649c5c"
+        }
+      ]
+    },
+    "studio": {
+      "usedOn": [],
+      "note": "Used for About/Contact hero and story imagery.",
+      "images": [
+        {
+          "id": "1768818928341-3b31b8965c6d",
+          "alt": "Photography studio with lighting equipment and a chair",
+          "url": "https://images.unsplash.com/photo-1768818928341-3b31b8965c6d?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1768818928341-3b31b8965c6d"
+        },
+        {
+          "id": "1767130298927-2df12c33e5d6",
+          "alt": "Photography studio lighting set-up",
+          "url": "https://images.unsplash.com/photo-1767130298927-2df12c33e5d6?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1767130298927-2df12c33e5d6"
+        },
+        {
+          "id": "1471341971476-ae15ff5dd4ea",
+          "alt": "Camera and studio set-up",
+          "url": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1471341971476-ae15ff5dd4ea"
+        },
+        {
+          "id": "1786325492057-e45a9aea8c8a",
+          "alt": "Studio with a director chair, light and tall mirror",
+          "url": "https://images.unsplash.com/photo-1786325492057-e45a9aea8c8a?auto=format&fit=crop&w=2000&q=80",
+          "page": "https://unsplash.com/photos/1786325492057-e45a9aea8c8a"
+        }
+      ]
+    }
+  }
+}

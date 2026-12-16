@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "newborn-photoshoot",
+    "name": "Newborn Photoshoot",
+    "url": "services/newborn-photoshoot/",
+    "summary": "Gentle, safety-first sessions within the first 14 days, paced entirely around your baby.",
+    "galleryCategory": "newborn",
+    "coverImage": "https://images.unsplash.com/photo-1791013908525-774ca6447202?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "In-Studio Newborn Session",
+      "At-Home Newborn Session"
+    ],
+    "faqs": [
+      {
+        "q": "How much does a newborn photoshoot cost in {city}?",
+        "a": "Pricing depends on studio or home, the number of setups and family frames. Message us on WhatsApp for the current package sheet; there are no hidden extras."
+      },
+      {
+        "q": "What is the best age for a newborn photoshoot?",
+        "a": "Between 5 and 14 days old, when babies are sleepiest and curl naturally into posed positions."
+      },
+      {
+        "q": "Is 3 weeks too late for a newborn shoot?",
+        "a": "Not at all. Older newborns are more awake, so we lean into lifestyle and wrapped frames rather than curled poses."
+      },
+      {
+        "q": "Do you come to our home for the shoot?",
+        "a": "Yes. We cover all of {city} and nearby areas with a portable kit and backdrops."
+      },
+      {
+        "q": "How long does a newborn session take?",
+        "a": "Plan for 3 to 4 hours in the studio and 2.5 to 3 hours at home, including feeds and breaks."
+      },
+      {
+        "q": "Is newborn photography safe for my baby?",
+        "a": "Safety comes first. Tricky poses are composited from supported shots and a parent is always within reach."
+      },
+      {
+        "q": "What do I need to bring to the session?",
+        "a": "Extra nappies, wipes, a feed for baby and a muslin cloth. We provide everything for the setups."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Sneak peeks within 48 hours and the full edited gallery within 2 to 3 weeks."
+      }
+    ]
+  },
+  {
+    "slug": "pre-birthday-photoshoot",
+    "name": "Pre-Birthday Photoshoot",
+    "url": "services/pre-birthday-photoshoot/",
+    "summary": "Capture the excitement and personality before the big day, ready for invites and party walls.",
+    "galleryCategory": "pre-birthday",
+    "coverImage": "https://images.unsplash.com/photo-1516668557604-c8e814fdb184?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Studio Theme Session",
+      "Studio + Outdoor Session"
+    ],
+    "faqs": [
+      {
+        "q": "When should we do a pre-birthday shoot?",
+        "a": "Three to four weeks before the party gives enough time for edits, invites and prints."
+      },
+      {
+        "q": "Can you match our party theme?",
+        "a": "Yes. Share your theme and colours and we design the set to match."
+      },
+      {
+        "q": "How many outfits can we bring?",
+        "a": "Two in the studio package and three with the outdoor add-on."
+      },
+      {
+        "q": "Do you design the invitation as well?",
+        "a": "We deliver print-ready selects; invitation design is available as an add-on."
+      },
+      {
+        "q": "What if my child is shy or cranky?",
+        "a": "We go slow, take breaks and use games. Most children warm up in the first 15 minutes."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Invite selects within 7 days and the full gallery within 2 weeks."
+      }
+    ]
+  },
+  {
+    "slug": "baby-kids-themed-photoshoots",
+    "name": "Baby & Kids Themed Photoshoots",
+    "url": "services/baby-kids-themed-photoshoots/",
+    "summary": "Milestone shoots on handcrafted themed sets, from Krishna and Ganesha to festival looks.",
+    "galleryCategory": "baby-themed",
+    "coverImage": "https://images.unsplash.com/photo-1768657892229-99b3be035614?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Single Theme Session",
+      "Milestone Series"
+    ],
+    "faqs": [
+      {
+        "q": "What age is best for themed shoots?",
+        "a": "Sitting babies of 6 months and above get the most variety, but we have themes from 3 months."
+      },
+      {
+        "q": "Do you provide the outfits?",
+        "a": "Yes, every theme comes with outfits and accessories in baby sizes."
+      },
+      {
+        "q": "Can we bring our own outfit?",
+        "a": "Of course. Family heirlooms and festival clothes are always welcome."
+      },
+      {
+        "q": "Can we request a custom theme?",
+        "a": "Yes. Share a reference and we will quote for a custom-built set."
+      },
+      {
+        "q": "How long does a themed session take?",
+        "a": "About 1 to 1.5 hours including breaks."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Your edited gallery is ready within 10 to 14 days."
+      }
+    ]
+  },
+  {
+    "slug": "baby-kids-model-photoshoots",
+    "name": "Baby & Kids Model Photoshoots",
+    "url": "services/baby-kids-model-photoshoots/",
+    "summary": "Clean, agency-ready portfolio frames for baby and kid models, ads and catalogues.",
+    "galleryCategory": "kids-model",
+    "coverImage": "https://images.unsplash.com/photo-1726303827945-9c6e9c3a1a63?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Starter Portfolio",
+      "Pro Portfolio"
+    ],
+    "faqs": [
+      {
+        "q": "What age can my child start modelling?",
+        "a": "Agencies cast from a few months old. We shoot portfolios for babies and kids up to 14 years."
+      },
+      {
+        "q": "Do you connect us with agencies?",
+        "a": "We don't represent children, but we format the images to suit common agency requirements."
+      },
+      {
+        "q": "What should my child wear?",
+        "a": "Plain, well-fitting clothes in solid colours. Avoid big logos and busy prints."
+      },
+      {
+        "q": "Is heavy editing done?",
+        "a": "No. Agencies want natural images, so we only do light clean-up."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Within 5 working days for Pro and 7 days for Starter."
+      }
+    ]
+  },
+  {
+    "slug": "cake-smash-photoshoot",
+    "name": "Cake Smash Photoshoot",
+    "url": "services/cake-smash-photoshoot/",
+    "summary": "The messiest, happiest first-birthday tradition, with a custom smash cake and bath splash.",
+    "galleryCategory": "cakesmash",
+    "coverImage": "https://images.unsplash.com/photo-1564228511783-821f2f547f44?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Classic Cake Smash",
+      "Cake Smash + Milestone"
+    ],
+    "faqs": [
+      {
+        "q": "Is the cake included?",
+        "a": "Yes. A baby-safe smash cake in your colours is part of every package, eggless on request."
+      },
+      {
+        "q": "What if my baby doesn't touch the cake?",
+        "a": "It happens! We have gentle tricks, and the reluctant faces make adorable frames too."
+      },
+      {
+        "q": "What should we bring?",
+        "a": "A change of clothes, a towel and a favourite toy. We handle the rest."
+      },
+      {
+        "q": "When should we book?",
+        "a": "Two to four weeks before the first birthday works best."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Your edited gallery arrives within 10 to 14 days."
+      }
+    ]
+  },
+  {
+    "slug": "pre-wedding-photoshoot",
+    "name": "Pre-Wedding Photoshoot",
+    "url": "services/pre-wedding-photoshoot/",
+    "summary": "Cinematic stills and films at heritage spots, beaches and gardens in and around the city.",
+    "galleryCategory": "pre-wedding",
+    "coverImage": "https://images.unsplash.com/photo-1630526720753-aa4e71acf67d?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Half-Day City Shoot",
+      "Full-Day Destination Shoot"
+    ],
+    "faqs": [
+      {
+        "q": "Where can we shoot in and around {city}?",
+        "a": "We suggest heritage, nature and urban spots based on your style, plus travel options for destination shoots."
+      },
+      {
+        "q": "How many outfits should we plan?",
+        "a": "Two for a half-day shoot and three to four for a full day."
+      },
+      {
+        "q": "Do you arrange make-up artists?",
+        "a": "We can recommend trusted artists who know how to style for camera."
+      },
+      {
+        "q": "Who pays for location permits?",
+        "a": "Permit fees are billed at actual cost; we handle the paperwork."
+      },
+      {
+        "q": "When will we get the film?",
+        "a": "Stills in 2 to 3 weeks and the cinematic film in 3 to 4 weeks."
+      }
+    ]
+  },
+  {
+    "slug": "maternity-photoshoot",
+    "name": "Maternity Photoshoot",
+    "url": "services/maternity-photoshoot/",
+    "summary": "Elegant studio or golden-hour outdoor sessions that celebrate the glow of motherhood.",
+    "galleryCategory": "maternity",
+    "coverImage": "https://images.unsplash.com/photo-1568043625493-2b0633c7c491?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Studio Maternity Session",
+      "Outdoor Golden-Hour Session"
+    ],
+    "faqs": [
+      {
+        "q": "When is the best time for a maternity shoot?",
+        "a": "Between 28 and 34 weeks, when the bump is visible and you still feel comfortable."
+      },
+      {
+        "q": "Do you provide gowns?",
+        "a": "Yes, our wardrobe includes gowns and fabrics in a range of sizes and colours."
+      },
+      {
+        "q": "Can my partner and children join?",
+        "a": "Absolutely. Family frames are included in every package."
+      },
+      {
+        "q": "Can we do a valaikappu or seemantham theme?",
+        "a": "Yes. We style traditional looks with sarees, bangles and flowers."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Your edited gallery arrives within 2 weeks."
+      }
+    ]
+  },
+  {
+    "slug": "couple-photoshoot",
+    "name": "Couple Photoshoot",
+    "url": "services/couple-photoshoot/",
+    "summary": "Anniversaries, proposals or just because, in the studio, outdoors or at home.",
+    "galleryCategory": "couple",
+    "coverImage": "https://images.unsplash.com/photo-1774814319627-6b105a4dbf03?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Studio Couple Session",
+      "Outdoor Couple Session"
+    ],
+    "faqs": [
+      {
+        "q": "We feel awkward on camera. Is that okay?",
+        "a": "Most couples do at first. Our prompts make it feel like a date, not a photoshoot."
+      },
+      {
+        "q": "Can you help plan a surprise proposal?",
+        "a": "Yes. We coordinate timing and hide in plain sight."
+      },
+      {
+        "q": "Where can we shoot?",
+        "a": "Our studio, a public location in {city} or your home."
+      },
+      {
+        "q": "How many outfits can we bring?",
+        "a": "Two outfits are included in both packages."
+      },
+      {
+        "q": "How soon will we get the photos?",
+        "a": "Sneak peeks in 48 hours and the full gallery within 2 weeks."
+      }
+    ]
+  },
+  {
+    "slug": "fashion-model-photoshoots",
+    "name": "Fashion & Model Photoshoots",
+    "url": "services/fashion-model-photoshoots/",
+    "summary": "Editorial portfolios, lookbooks and designer catalogues with pro lighting and styling.",
+    "galleryCategory": "fashion",
+    "coverImage": "https://images.unsplash.com/photo-1631005436794-ccaa79de61ba?auto=format&fit=crop&w=1600&q=80",
+    "options": [
+      "Model Portfolio",
+      "Designer Lookbook"
+    ],
+    "faqs": [
+      {
+        "q": "Do you provide hair and make-up?",
+        "a": "We can book an experienced HMUA for an additional fee."
+      },
+      {
+        "q": "How many looks can I do?",
+        "a": "Three in a portfolio session, or up to 15 for designer lookbooks."
+      },
+      {
+        "q": "Can we shoot outdoors?",
+        "a": "Yes, outdoor and location shoots in and around {city} are available."
+      },
+      {
+        "q": "Do I get raw files?",
+        "a": "We deliver fully edited images; raw files are not included."
+      },
+      {
+        "q": "How soon will I get the photos?",
+        "a": "Retouched images within 7 working days."
+      }
+    ]
+  }
+]
